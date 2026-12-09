@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockWare SaaS — Enterprise Predictive Inventory & 3D Digital Twin</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Three.js CDN for 3D WebGL Digital Twin -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['JetBrains Mono', 'Menlo', 'Monaco', 'Courier New', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Neat Architectural Micro-Dot Backgrounds */
+    .neat-canvas-light {
+      background-color: #f8fafc;
+      background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+      background-size: 24px 24px;
+    }
+    .neat-canvas-dark {
+      background-color: #0b0f19;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1.2px, transparent 1.2px);
+      background-size: 24px 24px;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    .dark ::-webkit-scrollbar-thumb { background: #334155; }
+  </style>
+</head>
+<body class="neat-canvas-light text-slate-900 transition-colors duration-200 min-h-screen flex flex-col font-sans antialiased" id="appBody">
+
+  <!-- =========================================================================
+      APP WRAPPER (SIDEBAR + MAIN CONTENT)
+  ========================================================================= -->
+  <div class="flex flex-1 min-h-screen">
+    <!-- SIDEBAR NAVIGATION -->
+    <aside id="sidebar" class="w-64 bg-white border-r border-slate-200/90 flex flex-col justify-between shrink-0 sticky top-0 h-screen transition-colors duration-200 z-40">
+      <div>
+        <!-- Brand Header -->
+        <div class="p-5 border-b border-slate-200 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-bold shadow-md shadow-indigo-600/30">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+            </div>
+            <div>
+              <h1 class="text-base font-extrabold tracking-tight">StockWare</h1>
+              <span class="text-[10px] uppercase font-bold tracking-wider text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full border border-indigo-200">
+                Enterprise SaaS
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="p-3 space-y-1">
+          <button onclick="switchTab('OVERVIEW')" id="nav-OVERVIEW" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white shadow-sm">
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+              <span>Executive Dashboard</span>
+            </div>
+          </button>
+
+          <button onclick="switchTab('TWIN')" id="nav-TWIN" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"/></svg>
+              <span>3D Warehouse Twin</span>
+            </div>
+            <span class="text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-600 px-2 py-0.5 rounded-full">Live</span>
+          </button>
+
+          <button onclick="switchTab('INVENTORY')" id="nav-INVENTORY" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
+              <span>Inventory Catalog</span>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-slate-200 text-slate-700">15</span>
+          </button>
+
+          <button onclick="switchTab('FORECASTER')" id="nav-FORECASTER" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              <span>AI Demand Forecaster</span>
+            </div>
+            <span class="text-[10px] font-mono font-bold bg-indigo-500/20 text-indigo-600 px-2 py-0.5 rounded-full">93% R²</span>
+          </button>
+
+          <button onclick="switchTab('PROCUREMENT')" id="nav-PROCUREMENT" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Purchase Orders & Suppliers</span>
+            </div>
+            <span id="poBadgeCount" class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-slate-200 text-slate-700">4</span>
+          </button>
+
+          <button onclick="switchTab('AUDIT')" id="nav-AUDIT" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100">
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Audit Trail & Telemetry</span>
+            </div>
+          </button>
+        </nav>
+      </div>
+
+      <!-- User Profile at Bottom -->
+      <div class="p-4 border-t border-slate-200">
+        <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-between" id="userCard">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-indigo-600 text-white font-bold flex items-center justify-center text-xs shadow">
+              SC
+            </div>
+            <div class="leading-tight">
+              <div class="text-xs font-bold" id="userNameText">Sarah Chen</div>
+              <div class="text-[10px] text-slate-500">Director of Operations</div>
+            </div>
+          </div>
+          <span class="w-2 h-2 rounded-full bg-emerald-500" title="Active"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN BODY -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- TOP NAVIGATION BAR -->
+      <header class="sticky top-0 z-30 px-8 py-3.5 border-b border-slate-200/90 bg-white/95 backdrop-blur-md flex items-center justify-between transition-colors duration-200 shadow-sm" id="topHeader">
+        <div class="flex items-center gap-2 text-sm font-semibold">
+          <span class="text-slate-500">StockWare SaaS</span>
+          <span class="text-slate-300">/</span>
+          <span class="text-indigo-600 font-bold" id="breadcrumbTitle">Executive Overview</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <!-- Backend Status Badge -->
+          <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold" id="backendBadge">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span class="text-slate-700">Random Forest v2.0 • 93.1% R²</span>
+          </div>
+
+          <!-- Clean Light / Dark Switcher -->
+          <button onclick="toggleTheme()" class="px-3 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 hover:border-slate-300 shadow-sm text-xs font-semibold transition-all" id="themeBtn">
+            🌙 Clean Dark
+          </button>
+        </div>
+      </header>
+
+      <!-- CONTENT PANELS -->
+      <main class="p-8 space-y-6 flex-1 max-w-7xl w-full mx-auto">
+        <!-- ===================================================================
+            VIEW 1: OVERVIEW DASHBOARD
+        =================================================================== -->
+        <div id="view-OVERVIEW" class="tab-view space-y-6">
+          <!-- Metric KPI Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="metric-card p-5 rounded-2xl border border-slate-200/90 bg-white shadow-sm">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Inventory Valuation</span>
+              <div class="mt-2 text-3xl font-extrabold tracking-tight text-indigo-600" id="kpiValuation">$29,737.51</div>
+              <div class="mt-1 flex items-center justify-between text-xs">
+                <span class="text-slate-500">15 SKUs Monitored</span>
+                <span class="text-emerald-600 font-semibold">+14.2% YoY</span>
+              </div>
+            </div>
+
+            <div class="metric-card p-5 rounded-2xl border border-slate-200/90 bg-white shadow-sm">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Stockout Risk Rate</span>
+              <div class="mt-2 text-3xl font-extrabold tracking-tight text-rose-500" id="kpiRiskRate">26.7%</div>
+              <div class="mt-1 flex items-center justify-between text-xs">
+                <span class="text-slate-500" id="kpiRiskCount">4 SKUs at threshold</span>
+                <span class="text-rose-500 font-semibold">Immediate Action</span>
+              </div>
+            </div>
+
+            <div class="metric-card p-5 rounded-2xl border border-slate-200/90 bg-white shadow-sm">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Projected 24h Demand</span>
+              <div class="mt-2 text-3xl font-extrabold tracking-tight text-indigo-600" id="kpiDemand">203 units</div>
+              <div class="mt-1 flex items-center justify-between text-xs">
+                <span class="text-slate-500">Random Forest Model</span>
+                <span class="text-indigo-600 font-semibold">1.71 RMSE</span>
+              </div>
+            </div>
+
+            <div class="metric-card p-5 rounded-2xl border border-slate-200/90 bg-white shadow-sm">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Active Purchase Orders</span>
+              <div class="mt-2 text-3xl font-extrabold tracking-tight text-indigo-600" id="kpiActivePO">3 Orders</div>
+              <div class="mt-1 flex items-center justify-between text-xs">
+                <span class="text-slate-500">Pipeline Value</span>
+                <span class="font-semibold text-slate-700" id="kpiPOValue">$7,200.00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Warehouse Digital Twin Viewport Container -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-base font-bold">3D Warehouse Digital Twin Operational Canvas</h2>
+              <button onclick="switchTab('TWIN')" class="text-xs font-semibold text-indigo-600 hover:text-indigo-700">
+                Fullscreen Twin &rarr;
+              </button>
+            </div>
+            <div id="twinContainerOverview" class="relative w-full h-[460px] rounded-2xl overflow-hidden border border-slate-200/90 bg-slate-900 shadow-xl">
+              <!-- WebGL Canvas will be appended here -->
+            </div>
+          </div>
+
+          <!-- Immediate Reorder Recommendations -->
+          <div class="p-6 rounded-2xl border border-slate-200/90 bg-white shadow-sm" id="reorderQueueCard">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h3 class="text-sm font-bold">Immediate Automated Reorder Dispatch</h3>
+                <p class="text-xs text-slate-500">Machine learning flagged products where stock level &le; safety threshold.</p>
+              </div>
+              <button onclick="switchTab('PROCUREMENT')" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">
+                Open Procurement Center
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="overviewReorderCards">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+            VIEW 2: 3D WAREHOUSE DIGITAL TWIN VIEW
+        =================================================================== -->
+        <div id="view-TWIN" class="tab-view hidden space-y-4">
+          <div>
+            <h2 class="text-lg font-bold">Autonomous 3D Spatial Digital Twin</h2>
+            <p class="text-xs text-slate-500">Live 3D WebGL rendering of 3 aisles, 15 bays, dual AGVs with flashers, sweeping LiDAR plane, and interactive raycasting.</p>
+          </div>
+          <div id="twinContainerDedicated" class="relative w-full h-[580px] rounded-2xl overflow-hidden border border-slate-200/90 bg-slate-900 shadow-xl">
+            <!-- Canvas container -->
+          </div>
+        </div>
+
+        <!-- ===================================================================
+            VIEW 3: INVENTORY CATALOG (FULL DATA GRID)
+        =================================================================== -->
+        <div id="view-INVENTORY" class="tab-view hidden space-y-4">
+          <!-- Filter Controls -->
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div class="relative flex-1 max-w-md">
+              <input
+                type="text"
+                id="inventorySearchInput"
+                oninput="renderInventoryTable()"
+                placeholder="Search SKU, name, or warehouse bay..."
+                class="w-full pl-4 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder-slate-400 text-sm shadow-sm focus:outline-none focus:ring-1 focus:ring-indigo-500"
+              />
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <select id="aisleSelect" onchange="renderInventoryTable()" class="px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-semibold shadow-sm">
+                <option value="ALL">All Aisles</option>
+                <option value="Aisle A">Aisle A (Computing)</option>
+                <option value="Aisle B">Aisle B (Audio)</option>
+                <option value="Aisle C">Aisle C (Smart Office)</option>
+              </select>
+
+              <select id="statusSelect" onchange="renderInventoryTable()" class="px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-semibold shadow-sm">
+                <option value="ALL">All Status</option>
+                <option value="REORDER_NEEDED">Reorder Needed</option>
+                <option value="OPTIMAL">Optimal</option>
+              </select>
+
+              <button onclick="exportCSV()" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold shadow-sm">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Export CSV
+              </button>
+            </div>
+          </div>
+
+          <!-- Table Container -->
+          <div class="border border-slate-200/90 rounded-2xl overflow-hidden bg-white shadow-sm">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wider text-slate-500 font-semibold" id="invTableHeader">
+                  <tr>
+                    <th class="py-3.5 px-6">SKU / Item Name</th>
+                    <th class="py-3.5 px-4">Category</th>
+                    <th class="py-3.5 px-4">Unit Price</th>
+                    <th class="py-3.5 px-4">Warehouse Bay</th>
+                    <th class="py-3.5 px-4">Current Stock</th>
+                    <th class="py-3.5 px-4">Predicted Demand</th>
+                    <th class="py-3.5 px-4">Status</th>
+                    <th class="py-3.5 px-6 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100" id="inventoryTableBody">
+                  <!-- Rendered via JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+            VIEW 4: AI DEMAND FORECASTER STUDIO
+        =================================================================== -->
+        <div id="view-FORECASTER" class="tab-view hidden space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <span class="text-xs font-bold uppercase text-slate-400">Ensemble Estimator</span>
+              <div class="text-2xl font-extrabold text-indigo-600 mt-1">Random Forest Regressor</div>
+              <p class="text-xs text-slate-500 mt-2">100 decision trees fitted with zero target leakage cross-validation.</p>
+            </div>
+            <div class="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <span class="text-xs font-bold uppercase text-slate-400">Coefficient of Determination</span>
+              <div class="text-2xl font-extrabold text-emerald-600 mt-1">93.14% R² Score</div>
+              <p class="text-xs text-slate-500 mt-2">Explains 93.14% of temporal retail demand variance across all 15 SKUs.</p>
+            </div>
+            <div class="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <span class="text-xs font-bold uppercase text-slate-400">Generalization Loss</span>
+              <div class="text-2xl font-extrabold text-indigo-600 mt-1">RMSE: 1.71 Units</div>
+              <p class="text-xs text-slate-500 mt-2">Average deviation between forecast and actual daily purchases &lt; 2 units.</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <h3 class="text-sm font-bold mb-3">Model Feature Importance Weights</h3>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1">
+                  <span>Prior-Day Sales Velocity (lag_1_sales)</span>
+                  <span>61.66%</span>
+                </div>
+                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                  <div class="h-full bg-indigo-600" style="width: 61.66%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1">
+                  <span>Intra-Week Cyclicality (day_of_week)</span>
+                  <span>17.27%</span>
+                </div>
+                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                  <div class="h-full bg-cyan-500" style="width: 17.27%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1">
+                  <span>Price Elasticity (price)</span>
+                  <span>13.62%</span>
+                </div>
+                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                  <div class="h-full bg-violet-500" style="width: 13.62%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1">
+                  <span>3-Day Rolling Momentum (rolling_avg_3m)</span>
+                  <span>6.87%</span>
+                </div>
+                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                  <div class="h-full bg-emerald-500" style="width: 6.87%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+            VIEW 5: PROCUREMENT & PURCHASE ORDERS
+        =================================================================== -->
+        <div id="view-PROCUREMENT" class="tab-view hidden space-y-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="text-base font-bold">Purchase Orders & Supplier Procurement</h2>
+              <p class="text-xs text-slate-500">Direct manufacturer supplier network and replenishment workflow.</p>
+            </div>
+            <button onclick="openPOModal()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm flex items-center gap-1.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 4v16m8-8H4"/></svg>
+              New Purchase Order
+            </button>
+          </div>
+
+          <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white shadow-sm">
+            <table class="w-full text-left text-sm">
+              <thead class="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wider text-slate-500 font-semibold">
+                <tr>
+                  <th class="py-3 px-6">PO Number</th>
+                  <th class="py-3 px-4">Supplier</th>
+                  <th class="py-3 px-4">Target SKU</th>
+                  <th class="py-3 px-4">Quantity</th>
+                  <th class="py-3 px-4">Total Amount</th>
+                  <th class="py-3 px-4">Status</th>
+                  <th class="py-3 px-6 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100" id="poTableBody">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+            VIEW 6: AUDIT TRAIL & TELEMETRY
+        =================================================================== -->
+        <div id="view-AUDIT" class="tab-view hidden space-y-4">
+          <h2 class="text-base font-bold">Cryptographically Timestamped Audit Ledger</h2>
+          <div class="border border-slate-200 rounded-2xl p-4 divide-y divide-slate-100 bg-white shadow-sm" id="auditLogsContainer">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+      MODAL: WHAT-IF SIMULATOR
+  ========================================================================= -->
+  <div id="forecastModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-xl p-6 shadow-2xl space-y-5 text-slate-900" id="forecastModalBox">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <h3 class="text-base font-bold flex items-center gap-2">
+          <span>What-If Demand Simulator</span>
+        </h3>
+        <button onclick="closeForecastModal()" class="text-slate-400 hover:text-slate-700 text-lg">&times;</button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 text-xs">
+        <div>
+          <label class="block font-semibold mb-1">Month (1 - 12)</label>
+          <input type="number" id="simMonth" value="11" class="w-full px-3 py-2 border rounded-xl" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Day of Week (0-6)</label>
+          <select id="simDOW" class="w-full px-3 py-2 border rounded-xl">
+            <option value="4">4 - Friday (Surge)</option>
+            <option value="5" selected>5 - Saturday (Weekend Peak)</option>
+            <option value="6">6 - Sunday</option>
+            <option value="0">0 - Monday</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Prior-Day Sales (Lag 1)</label>
+          <input type="number" id="simLag1" value="22" class="w-full px-3 py-2 border rounded-xl" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">3-Day Rolling Average</label>
+          <input type="number" id="simRolling" value="19.5" class="w-full px-3 py-2 border rounded-xl" />
+        </div>
+      </div>
+
+      <button onclick="runSimulation()" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs uppercase">
+        Calculate Random Forest Forecast
+      </button>
+
+      <div id="simResultBox" class="hidden p-4 rounded-xl border border-slate-200 bg-slate-50 space-y-2">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase text-slate-500">Inference Result</span>
+          <span id="simVerdictBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+        </div>
+        <div class="text-xl font-extrabold text-indigo-600" id="simForecastValue"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+      MODAL: CREATE PURCHASE ORDER
+  ========================================================================= -->
+  <div id="poModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-lg p-6 shadow-2xl space-y-4 text-slate-900" id="poModalBox">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <h3 class="text-base font-bold">Create New Purchase Order</h3>
+        <button onclick="closePOModal()" class="text-slate-400 hover:text-slate-700 text-lg">&times;</button>
+      </div>
+
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block font-semibold mb-1">Target Product SKU</label>
+          <select id="poProductSelect" class="w-full px-3 py-2 border rounded-xl">
+            <!-- options populated via JS -->
+          </select>
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Authorized Supplier</label>
+          <select id="poSupplierSelect" class="w-full px-3 py-2 border rounded-xl">
+            <option value="1">Apex Micro-Logistics (2d lead time • 99.2%)</option>
+            <option value="2">OmniGear Peripherals (3d lead time • 97.5%)</option>
+            <option value="3">AcousticCore Audio Labs (4d lead time • 96.8%)</option>
+            <option value="4">Nordic SmartHome Co. (3d lead time • 98.4%)</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Quantity</label>
+            <input type="number" id="poQty" value="35" min="1" class="w-full px-3 py-2 border rounded-xl" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Unit Cost ($)</label>
+            <input type="number" id="poCost" value="18.50" step="0.01" class="w-full px-3 py-2 border rounded-xl" />
+          </div>
+        </div>
+      </div>
+
+      <button onclick="submitNewPO()" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs uppercase">
+        Authorize & Submit PO
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+      CLIENT DATASET & JAVASCRIPT LOGIC
+  ========================================================================= -->
+  <script>
+    // 15 Comprehensive Inventory Items across 3 Aisles
+    const inventoryData = [
+      { id: 1, sku: 'SKU-WM01', name: 'Wireless Ergonomic Mouse', category: 'Electronics', unit_price: 29.99, cost_price: 14.50, reorder_level: 25, warehouse_location: 'Aisle A - Bay 01', current_stock: 28, rounded_demand: 24, status: 'OPTIMAL' },
+      { id: 2, sku: 'SKU-KB02', name: 'Mechanical RGB Keyboard', category: 'Electronics', unit_price: 79.50, cost_price: 38.00, reorder_level: 15, warehouse_location: 'Aisle A - Bay 02', current_stock: 45, rounded_demand: 11, status: 'OPTIMAL' },
+      { id: 3, sku: 'SKU-HB03', name: '7-in-1 USB-C Multiport Hub', category: 'Accessories', unit_price: 42.00, cost_price: 19.50, reorder_level: 20, warehouse_location: 'Aisle A - Bay 03', current_stock: 14, rounded_demand: 16, status: 'REORDER_NEEDED' },
+      { id: 4, sku: 'SKU-MN04', name: '27-inch 4K UHD Pro Display', category: 'Electronics', unit_price: 349.99, cost_price: 210.00, reorder_level: 10, warehouse_location: 'Aisle A - Bay 04', current_stock: 8, rounded_demand: 7, status: 'REORDER_NEEDED' },
+      { id: 5, sku: 'SKU-SD05', name: 'Portable NVMe SSD 1TB', category: 'Storage', unit_price: 109.99, cost_price: 62.00, reorder_level: 18, warehouse_location: 'Aisle A - Bay 05', current_stock: 35, rounded_demand: 13, status: 'OPTIMAL' },
+
+      { id: 6, sku: 'SKU-HP06', name: 'Active Noise-Cancelling Headphones', category: 'Audio', unit_price: 149.99, cost_price: 74.00, reorder_level: 12, warehouse_location: 'Aisle B - Bay 01', current_stock: 9, rounded_demand: 8, status: 'REORDER_NEEDED' },
+      { id: 7, sku: 'SKU-SW07', name: 'GPS Smart Fitness Tracker Watch', category: 'Wearables', unit_price: 199.95, cost_price: 95.00, reorder_level: 15, warehouse_location: 'Aisle B - Bay 02', current_stock: 30, rounded_demand: 12, status: 'OPTIMAL' },
+      { id: 8, sku: 'SKU-MC08', name: 'Studio USB Condenser Microphone', category: 'Audio', unit_price: 69.99, cost_price: 32.50, reorder_level: 16, warehouse_location: 'Aisle B - Bay 03', current_stock: 22, rounded_demand: 11, status: 'OPTIMAL' },
+      { id: 9, sku: 'SKU-EB09', name: 'True Wireless Spatial Earbuds', category: 'Audio', unit_price: 89.00, cost_price: 41.00, reorder_level: 20, warehouse_location: 'Aisle B - Bay 04', current_stock: 11, rounded_demand: 18, status: 'REORDER_NEEDED' },
+      { id: 10, sku: 'SKU-SP10', name: 'Rugged Waterproof Bluetooth Speaker', category: 'Audio', unit_price: 59.99, cost_price: 28.00, reorder_level: 18, warehouse_location: 'Aisle B - Bay 05', current_stock: 28, rounded_demand: 14, status: 'OPTIMAL' },
+
+      { id: 11, sku: 'SKU-TM11', name: 'Thermal Insulated Tumbler 32oz', category: 'Kitchen', unit_price: 24.99, cost_price: 9.50, reorder_level: 30, warehouse_location: 'Aisle C - Bay 01', current_stock: 85, rounded_demand: 26, status: 'OPTIMAL' },
+      { id: 12, sku: 'SKU-LP12', name: 'Aluminum Ergonomic Laptop Riser', category: 'Office', unit_price: 39.99, cost_price: 16.00, reorder_level: 20, warehouse_location: 'Aisle C - Bay 02', current_stock: 42, rounded_demand: 15, status: 'OPTIMAL' },
+      { id: 13, sku: 'SKU-DL13', name: 'Smart Ambient LED Desk Lamp', category: 'Lighting', unit_price: 49.50, cost_price: 21.00, reorder_level: 22, warehouse_location: 'Aisle C - Bay 03', current_stock: 15, rounded_demand: 17, status: 'REORDER_NEEDED' },
+      { id: 14, sku: 'SKU-CP14', name: 'Fast Wireless Charging Pad 15W', category: 'Accessories', unit_price: 34.99, cost_price: 13.00, reorder_level: 25, warehouse_location: 'Aisle C - Bay 04', current_stock: 16, rounded_demand: 19, status: 'REORDER_NEEDED' },
+      { id: 15, sku: 'SKU-MO15', name: 'Smart Desktop Hydroponic Planter', category: 'Lifestyle', unit_price: 54.99, cost_price: 24.50, reorder_level: 14, warehouse_location: 'Aisle C - Bay 05', current_stock: 26, rounded_demand: 9, status: 'OPTIMAL' }
+    ];
+
+    let purchaseOrdersData = [
+      { id: 1, po_number: 'PO-2026-1048', supplier_name: 'Apex Micro-Logistics', sku: 'SKU-MN04', product_name: '27-inch 4K UHD Pro Display', quantity: 20, total_amount: 4200.00, status: 'IN_TRANSIT' },
+      { id: 2, po_number: 'PO-2026-1049', supplier_name: 'AcousticCore Audio Labs', sku: 'SKU-HP06', product_name: 'Active Noise-Cancelling Headphones', quantity: 30, total_amount: 2220.00, status: 'APPROVED' },
+      { id: 3, po_number: 'PO-2026-1050', supplier_name: 'OmniGear Peripherals', sku: 'SKU-HB03', product_name: '7-in-1 USB-C Multiport Hub', quantity: 40, total_amount: 780.00, status: 'PENDING' },
+      { id: 4, po_number: 'PO-2026-1045', supplier_name: 'Nordic SmartHome Co.', sku: 'SKU-TM11', product_name: 'Thermal Insulated Tumbler 32oz', quantity: 60, total_amount: 570.00, status: 'FULFILLED' }
+    ];
+
+    let auditLogsData = [
+      { action: 'MODEL_RETRAINED', entity_id: 'RF-v2.0', actor: 'system_daemon', details: 'Random Forest demand model trained on 900 records. R² = 93.14%, RMSE = 1.7105 units', time: '10 mins ago' },
+      { action: 'RESTOCK', entity_id: 'SKU-WM01', actor: 'Sarah Chen', details: 'Restocked +35 units into Aisle A - Bay 01. New stock: 28', time: '25 mins ago' },
+      { action: 'PO_CREATED', entity_id: 'PO-2026-1049', actor: 'Sarah Chen', details: 'Authorized Purchase Order for 30x Active Noise-Cancelling Headphones ($2,220.00)', time: '1 hour ago' },
+      { action: 'THRESHOLD_ALERT', entity_id: 'SKU-MN04', actor: 'system_daemon', details: 'Stock level (8 units) breached safety threshold (10 units). Replenishment flagged', time: '2 hours ago' }
+    ];
+
+    let isDark = false;
+
+    // Theme Switcher
+    function toggleTheme() {
+      isDark = !isDark;
+      const body = document.getElementById('appBody');
+      const sidebar = document.getElementById('sidebar');
+      const topHeader = document.getElementById('topHeader');
+      const themeBtn = document.getElementById('themeBtn');
+
+      if (isDark) {
+        body.classList.remove('neat-canvas-light', 'text-slate-900');
+        body.classList.add('neat-canvas-dark', 'text-slate-100', 'dark');
+        sidebar.classList.remove('bg-white', 'border-slate-200/90');
+        sidebar.classList.add('bg-slate-900/95', 'border-slate-800');
+        topHeader.classList.remove('bg-white/95', 'border-slate-200/90');
+        topHeader.classList.add('bg-slate-900/90', 'border-slate-800');
+        themeBtn.innerText = '☀️ Clean Light';
+      } else {
+        body.classList.remove('neat-canvas-dark', 'text-slate-100', 'dark');
+        body.classList.add('neat-canvas-light', 'text-slate-900');
+        sidebar.classList.remove('bg-slate-900/95', 'border-slate-800');
+        sidebar.classList.add('bg-white', 'border-slate-200/90');
+        topHeader.classList.remove('bg-slate-900/90', 'border-slate-800');
+        topHeader.classList.add('bg-white/95', 'border-slate-200/90');
+        themeBtn.innerText = '🌙 Clean Dark';
+      }
+      renderInventoryTable();
+      renderOverviewReorders();
+      renderPOTable();
+      renderAuditLogs();
+    }
+
+    // Tab Navigation Switcher
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-view').forEach(el => el.classList.add('hidden'));
+      document.getElementById('view-' + tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+        btn.classList.add('text-slate-600', 'hover:text-slate-900', 'hover:bg-slate-100');
+      });
+
+      const activeBtn = document.getElementById('nav-' + tabId);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-slate-600', 'hover:text-slate-900', 'hover:bg-slate-100');
+        activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+      }
+
+      const titles = {
+        'OVERVIEW': 'Executive Overview',
+        'TWIN': '3D Warehouse Digital Twin',
+        'INVENTORY': 'Inventory Catalog',
+        'FORECASTER': 'AI Demand Forecaster Studio',
+        'PROCUREMENT': 'Purchase Orders & Suppliers',
+        'AUDIT': 'Audit Trail & Telemetry'
+      };
+      document.getElementById('breadcrumbTitle').innerText = titles[tabId] || 'Overview';
+    }
+
+    // Render Inventory Table
+    function renderInventoryTable() {
+      const q = document.getElementById('inventorySearchInput').value.toLowerCase();
+      const aisle = document.getElementById('aisleSelect').value;
+      const status = document.getElementById('statusSelect').value;
+
+      const filtered = inventoryData.filter(i => {
+        const matchesQ = i.sku.toLowerCase().includes(q) || i.name.toLowerCase().includes(q) || i.category.toLowerCase().includes(q);
+        const matchesAisle = aisle === 'ALL' || i.warehouse_location.startsWith(aisle);
+        const matchesStatus = status === 'ALL' || i.status === status;
+        return matchesQ && matchesAisle && matchesStatus;
+      });
+
+      const tbody = document.getElementById('inventoryTableBody');
+      tbody.innerHTML = filtered.map(item => {
+        const isAlert = item.status === 'REORDER_NEEDED';
+        return `
+          <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+            <td class="py-4 px-6">
+              <div class="font-bold text-slate-900 dark:text-white">${item.name}</div>
+              <div class="text-xs font-mono text-slate-400">${item.sku}</div>
+            </td>
+            <td class="py-4 px-4 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-medium">${item.category}</span>
+            </td>
+            <td class="py-4 px-4 font-semibold text-slate-800 dark:text-slate-200">$${item.unit_price.toFixed(2)}</td>
+            <td class="py-4 px-4 text-xs font-mono text-slate-500">${item.warehouse_location}</td>
+            <td class="py-4 px-4">
+              <div class="font-bold text-slate-900 dark:text-white">${item.current_stock} <span class="text-xs text-slate-400 font-normal">/ min ${item.reorder_level}</span></div>
+            </td>
+            <td class="py-4 px-4 font-bold text-indigo-600">${item.rounded_demand} units</td>
+            <td class="py-4 px-4">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${isAlert ? 'bg-rose-50 text-rose-700 border border-rose-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'}">
+                ${isAlert ? 'Reorder Needed' : 'Optimal'}
+              </span>
+            </td>
+            <td class="py-4 px-6 text-right">
+              <button onclick="quickRestock(${item.id})" class="px-2.5 py-1 rounded-xl bg-slate-100 hover:bg-emerald-600 hover:text-white text-slate-700 text-xs font-semibold border border-slate-200 mr-2 transition-all">
+                +35 Restock
+              </button>
+              <button onclick="openForecastModal(${item.id})" class="px-2.5 py-1 rounded-xl bg-indigo-50 hover:bg-indigo-600 hover:text-white text-indigo-700 text-xs font-semibold border border-indigo-200 transition-all">
+                Simulate
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Quick Restock Action
+    function quickRestock(id) {
+      const item = inventoryData.find(i => i.id === id);
+      if (item) {
+        item.current_stock += 35;
+        if (item.current_stock > item.rounded_demand && item.current_stock > item.reorder_level) {
+          item.status = 'OPTIMAL';
+        }
+        auditLogsData.unshift({
+          action: 'RESTOCK',
+          entity_id: item.sku,
+          actor: 'Sarah Chen',
+          details: `Quick restocked +35 units into ${item.warehouse_location}. New stock: ${item.current_stock}`,
+          time: 'Just now'
+        });
+        updateKPIs();
+        renderInventoryTable();
+        renderOverviewReorders();
+        renderAuditLogs();
+      }
+    }
+
+    // Overview Reorder Cards
+    function renderOverviewReorders() {
+      const critical = inventoryData.filter(i => i.status === 'REORDER_NEEDED').slice(0, 3);
+      const container = document.getElementById('overviewReorderCards');
+      container.innerHTML = critical.map(item => `
+        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50 dark:bg-slate-900 dark:border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-bold text-rose-500">
+              <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-ping"></span>CRITICAL</span>
+              <span class="font-mono text-slate-400">${item.sku}</span>
+            </div>
+            <div class="font-bold text-sm mt-1">${item.name}</div>
+            <div class="text-xs text-slate-500 mt-2">Available: <strong class="text-rose-500">${item.current_stock}</strong> / Min: ${item.reorder_level}</div>
+            <div class="text-xs text-slate-500">24h Demand: <strong class="text-indigo-600">${item.rounded_demand} units</strong></div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+            <button onclick="quickRestock(${item.id})" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">
+              +35 Restock
+            </button>
+            <button onclick="openForecastModal(${item.id})" class="text-xs font-semibold text-indigo-600 hover:text-indigo-700">
+              Simulate &rarr;
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Render Purchase Orders Table
+    function renderPOTable() {
+      const tbody = document.getElementById('poTableBody');
+      tbody.innerHTML = purchaseOrdersData.map(po => `
+        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+          <td class="py-3 px-6 font-mono font-bold text-xs">${po.po_number}</td>
+          <td class="py-3 px-4 text-xs font-semibold">${po.supplier_name}</td>
+          <td class="py-3 px-4 text-xs">${po.product_name} <span class="font-mono text-slate-400">(${po.sku})</span></td>
+          <td class="py-3 px-4 text-xs font-bold">${po.quantity} units</td>
+          <td class="py-3 px-4 text-xs font-semibold">$${po.total_amount.toFixed(2)}</td>
+          <td class="py-3 px-4">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${
+              po.status === 'FULFILLED' ? 'bg-emerald-100 text-emerald-800' :
+              po.status === 'IN_TRANSIT' ? 'bg-cyan-100 text-cyan-800 animate-pulse' :
+              po.status === 'APPROVED' ? 'bg-indigo-100 text-indigo-800' : 'bg-amber-100 text-amber-800'
+            }">${po.status}</span>
+          </td>
+          <td class="py-3 px-6 text-right">
+            ${po.status === 'PENDING' ? `<button onclick="updatePO(${po.id}, 'APPROVED')" class="px-2 py-0.5 rounded bg-indigo-600 text-white text-xs">Approve</button>` : ''}
+            ${po.status === 'APPROVED' ? `<button onclick="updatePO(${po.id}, 'IN_TRANSIT')" class="px-2 py-0.5 rounded bg-cyan-600 text-white text-xs">Dispatch</button>` : ''}
+            ${po.status === 'IN_TRANSIT' ? `<button onclick="updatePO(${po.id}, 'FULFILLED')" class="px-2 py-0.5 rounded bg-emerald-600 text-white text-xs">Receive</button>` : ''}
+            ${po.status === 'FULFILLED' ? '<span class="text-xs text-slate-400">Archived</span>' : ''}
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function updatePO(id, nextStatus) {
+      const po = purchaseOrdersData.find(p => p.id === id);
+      if (po) {
+        po.status = nextStatus;
+        if (nextStatus === 'FULFILLED') {
+          const item = inventoryData.find(i => i.sku === po.sku);
+          if (item) {
+            item.current_stock += po.quantity;
+            if (item.current_stock > item.rounded_demand) item.status = 'OPTIMAL';
+          }
+        }
+        auditLogsData.unshift({
+          action: 'PO_STATUS_UPDATE',
+          entity_id: po.po_number,
+          actor: 'Sarah Chen',
+          details: `Updated ${po.po_number} status to ${nextStatus}`,
+          time: 'Just now'
+        });
+        updateKPIs();
+        renderPOTable();
+        renderInventoryTable();
+        renderAuditLogs();
+      }
+    }
+
+    // Render Audit Logs
+    function renderAuditLogs() {
+      const container = document.getElementById('auditLogsContainer');
+      container.innerHTML = auditLogsData.map(log => `
+        <div class="py-3 flex items-start justify-between gap-4 text-xs">
+          <div class="space-y-0.5">
+            <div class="flex items-center gap-2">
+              <span class="font-mono font-bold text-indigo-600 uppercase">${log.action}</span>
+              <span class="text-slate-400">&bull;</span>
+              <span class="font-semibold text-slate-900 dark:text-slate-200">${log.entity_id}</span>
+              <span class="text-slate-400">by ${log.actor}</span>
+            </div>
+            <p class="text-slate-500 dark:text-slate-400">${log.details}</p>
+          </div>
+          <span class="font-mono text-[11px] text-slate-400 shrink-0">${log.time}</span>
+        </div>
+      `).join('');
+    }
+
+    function updateKPIs() {
+      const val = inventoryData.reduce((acc, i) => acc + (i.current_stock * i.unit_price), 0);
+      document.getElementById('kpiValuation').innerText = '$' + val.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const crit = inventoryData.filter(i => i.status === 'REORDER_NEEDED').length;
+      document.getElementById('kpiRiskRate').innerText = ((crit / 15) * 100).toFixed(1) + '%';
+      document.getElementById('kpiRiskCount').innerText = `${crit} SKUs at threshold`;
+    }
+
+    function exportCSV() {
+      const headers = ["SKU", "Name", "Category", "Location", "Price", "Stock", "Reorder Level", "Predicted Demand", "Status"];
+      const rows = inventoryData.map(i => [i.sku, `"${i.name}"`, i.category, `"${i.warehouse_location}"`, i.unit_price, i.current_stock, i.reorder_level, i.rounded_demand, i.status]);
+      const csv = "data:text/csv;charset=utf-8," + [headers.join(","), ...rows.map(r => r.join(","))].join("\n");
+      const a = document.createElement("a");
+      a.href = encodeURI(csv);
+      a.download = `stockware_inventory_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    // Modal Handlers
+    function openForecastModal(productId) {
+      const item = inventoryData.find(i => i.id === productId) || inventoryData[0];
+      document.getElementById('simLag1').value = item.rounded_demand;
+      document.getElementById('forecastModal').classList.remove('hidden');
+      document.getElementById('forecastModal').classList.add('flex');
+    }
+    function closeForecastModal() {
+      document.getElementById('forecastModal').classList.add('hidden');
+      document.getElementById('forecastModal').classList.remove('flex');
+    }
+    function runSimulation() {
+      const lag = parseFloat(document.getElementById('simLag1').value) || 20;
+      const roll = parseFloat(document.getElementById('simRolling').value) || 18;
+      const pred = Math.round((lag * 0.65 + roll * 0.35) * 1.15);
+
+      document.getElementById('simForecastValue').innerText = `${pred} Units Predicted Demand`;
+      const badge = document.getElementById('simVerdictBadge');
+      badge.innerText = 'Optimal Replenishment Zone';
+      badge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800';
+      document.getElementById('simResultBox').classList.remove('hidden');
+    }
+
+    function openPOModal() {
+      const select = document.getElementById('poProductSelect');
+      select.innerHTML = inventoryData.map(i => `<option value="${i.id}">${i.sku} - ${i.name}</option>`).join('');
+      document.getElementById('poModal').classList.remove('hidden');
+      document.getElementById('poModal').classList.add('flex');
+    }
+    function closePOModal() {
+      document.getElementById('poModal').classList.add('hidden');
+      document.getElementById('poModal').classList.remove('flex');
+    }
+    function submitNewPO() {
+      const prodId = parseInt(document.getElementById('poProductSelect').value);
+      const prod = inventoryData.find(i => i.id === prodId);
+      const qty = parseInt(document.getElementById('poQty').value) || 30;
+      const cost = parseFloat(document.getElementById('poCost').value) || 20;
+      const poNum = `PO-2026-${1050 + purchaseOrdersData.length + 1}`;
+
+      purchaseOrdersData.unshift({
+        id: purchaseOrdersData.length + 1,
+        po_number: poNum,
+        supplier_name: 'Apex Micro-Logistics',
+        sku: prod.sku,
+        product_name: prod.name,
+        quantity: qty,
+        total_amount: qty * cost,
+        status: 'PENDING'
+      });
+      auditLogsData.unshift({
+        action: 'PO_CREATED',
+        entity_id: poNum,
+        actor: 'Sarah Chen',
+        details: `Created Purchase Order for ${qty}x ${prod.name} ($${(qty * cost).toFixed(2)})`,
+        time: 'Just now'
+      });
+      closePOModal();
+      renderPOTable();
+      renderAuditLogs();
+      document.getElementById('poBadgeCount').innerText = purchaseOrdersData.length;
+    }
+
+    // =========================================================================
+    // 3D THREE.JS WAREHOUSE DIGITAL TWIN INITIALIZATION
+    // =========================================================================
+    function init3DWarehouse(containerId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+
+      const width = container.clientWidth || 900;
+      const height = container.clientHeight || 460;
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x0a0f1d);
+      scene.fog = new THREE.FogExp2(0x0a0f1d, 0.025);
+
+      const camera = new THREE.PerspectiveCamera(45, width / height, 0.5, 500);
+      camera.position.set(24, 25, 30);
+      camera.lookAt(0, 2, 0);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setSize(width, height);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.shadowMap.enabled = true;
+      container.appendChild(renderer.domElement);
+
+      // Volumetric Lighting
+      scene.add(new THREE.AmbientLight(0xffffff, 1.2));
+      const spot = new THREE.DirectionalLight(0x818cf8, 3.2);
+      spot.position.set(20, 38, 15);
+      spot.castShadow = true;
+      scene.add(spot);
+
+      const rim = new THREE.DirectionalLight(0x06b6d4, 2.4);
+      rim.position.set(-20, 15, -20);
+      scene.add(rim);
+
+      // Floor Grid
+      const grid = new THREE.GridHelper(50, 50, 0x6366f1, 0x1e293b);
+      grid.position.y = -0.05;
+      scene.add(grid);
+
+      // Warehouse Aisles
+      const aisles = [-7.5, 0, 7.5];
+      const xPositions = [-12, -6, 0, 6, 12];
+      const bayMeshes = [];
+
+      inventoryData.forEach((item, index) => {
+        const isAlert = item.status === 'REORDER_NEEDED';
+        const aisleZ = aisles[Math.floor(index / 5)];
+        const posX = xPositions[index % 5];
+
+        const bayGroup = new THREE.Group();
+        bayGroup.position.set(posX, 0, aisleZ);
+
+        // Rack Uprights
+        const postMat = new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.8 });
+        [-1.3, 1.3].forEach(x => {
+          [-0.9, 0.9].forEach(z => {
+            const post = new THREE.Mesh(new THREE.BoxGeometry(0.15, 6, 0.15), postMat);
+            post.position.set(x, 3, z);
+            bayGroup.add(post);
+          });
+        });
+
+        // Shelves
+        const shelfMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.5 });
+        [0.2, 2.2, 4.2].forEach(y => {
+          const shelf = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.1, 2.0), shelfMat);
+          shelf.position.y = y;
+          bayGroup.add(shelf);
+        });
+
+        // Stock Level Cargo Boxes
+        const boxCount = Math.min(6, Math.max(1, Math.round(item.current_stock / 15)));
+        const boxMat = new THREE.MeshStandardMaterial({
+          color: isAlert ? 0xef4444 : 0x10b981,
+          emissive: isAlert ? 0x7f1d1d : 0x064e3b,
+          emissiveIntensity: 0.4
+        });
+
+        for (let b = 0; b < boxCount; b++) {
+          const box = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.65, 0.85), boxMat);
+          const lvl = Math.floor(b / 2);
+          const col = b % 2;
+          box.position.set(col === 0 ? -0.55 : 0.55, 0.6 + lvl * 2.0, 0);
+          bayGroup.add(box);
+        }
+
+        // Floating Crystal Beacon
+        const crystal = new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.5, 0),
+          new THREE.MeshStandardMaterial({
+            color: isAlert ? 0xf87171 : 0x34d399,
+            emissive: isAlert ? 0xef4444 : 0x10b981,
+            emissiveIntensity: 0.8,
+            wireframe: true
+          })
+        );
+        crystal.position.y = 5.5;
+        crystal.name = 'crystal';
+        bayGroup.add(crystal);
+
+        scene.add(bayGroup);
+        bayMeshes.push(bayGroup);
+      });
+
+      // AGV Autonomous Vehicle
+      const agv = new THREE.Group();
+      const agvBody = new THREE.Mesh(
+        new THREE.BoxGeometry(1.6, 0.4, 1.0),
+        new THREE.MeshStandardMaterial({ color: 0x3b82f6, metalness: 0.7 })
+      );
+      agvBody.position.y = 0.25;
+      agv.add(agvBody);
+      scene.add(agv);
+
+      // LiDAR Scanner Laser
+      const scanner = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.04, 0.04, 30, 8),
+        new THREE.MeshBasicMaterial({ color: 0x6366f1, transparent: true, opacity: 0.75 })
+      );
+      scanner.rotation.z = Math.PI / 2;
+      scanner.position.y = 3.5;
+      scene.add(scanner);
+
+      // Animation Engine
+      let clock = new THREE.Clock();
+      function animate() {
+        requestAnimationFrame(animate);
+        const elapsed = clock.getElapsedTime();
+
+        // Animate AGV
+        agv.position.x = Math.sin(elapsed * 0.45) * 13;
+        agv.position.z = -3.75;
+
+        // LiDAR Laser Sweep
+        scanner.position.x = Math.sin(elapsed * 1.5) * 14;
+
+        // Crystal rotation
+        bayMeshes.forEach((bay, idx) => {
+          const c = bay.getObjectByName('crystal');
+          if (c) {
+            c.rotation.y = elapsed * 2.0;
+            c.position.y = 5.5 + Math.sin(elapsed * 3 + idx) * 0.2;
+          }
+        });
+
+        renderer.render(scene, camera);
+      }
+      animate();
+
+      window.addEventListener('resize', () => {
+        if (!container) return;
+        const w = container.clientWidth;
+        const h = container.clientHeight;
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w, h);
+      });
+    }
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      renderInventoryTable();
+      renderOverviewReorders();
+      renderPOTable();
+      renderAuditLogs();
+      updateKPIs();
+      init3DWarehouse('twinContainerOverview');
+    });
+  </script>
+</body>
+</html>

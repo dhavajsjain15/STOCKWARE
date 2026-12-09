@@ -1,0 +1,901 @@
+product_id,sku,name,price,category,sale_date,seasonality_flag,quantity_sold
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-20,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-21,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-22,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-23,0,17
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-24,0,17
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-25,1,25
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-26,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-27,1,28
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-28,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-29,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-09-30,0,19
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-01,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-02,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-03,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-04,1,25
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-05,0,17
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-06,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-07,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-08,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-09,1,28
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-10,1,25
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-11,1,28
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-12,0,19
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-13,0,17
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-14,0,19
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-15,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-16,1,26
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-17,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-18,1,25
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-19,0,19
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-20,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-21,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-22,0,17
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-23,1,25
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-24,1,26
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-25,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-26,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-27,0,19
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-28,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-29,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-30,1,26
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-10-31,1,28
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-01,1,26
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-02,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-03,0,19
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-04,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-05,0,16
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-06,1,27
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-07,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-08,1,28
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-09,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-10,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-11,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-12,0,20
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-13,1,25
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-14,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-15,1,24
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-16,0,17
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-17,0,18
+1,SKU-WM01,Wireless Ergonomic Mouse,29.99,Electronics,2026-11-18,0,16
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-20,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-21,0,7
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-22,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-23,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-24,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-25,1,13
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-26,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-27,1,13
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-28,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-29,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-09-30,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-01,0,7
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-02,1,15
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-03,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-04,1,15
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-05,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-06,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-07,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-08,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-09,1,13
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-10,1,15
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-11,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-12,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-13,0,7
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-14,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-15,0,7
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-16,1,13
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-17,1,14
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-18,1,13
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-19,0,7
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-20,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-21,0,11
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-22,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-23,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-24,1,14
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-25,1,14
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-26,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-27,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-28,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-29,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-30,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-10-31,1,15
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-01,1,15
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-02,0,9
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-03,0,11
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-04,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-05,0,11
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-06,1,14
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-07,1,13
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-08,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-09,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-10,0,11
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-11,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-12,0,7
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-13,1,11
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-14,1,11
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-15,1,12
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-16,0,8
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-17,0,10
+2,SKU-KB02,Mechanical RGB Keyboard,79.5,Electronics,2026-11-18,0,11
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-20,1,20
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-21,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-22,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-23,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-24,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-25,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-26,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-27,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-28,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-29,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-09-30,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-01,0,15
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-02,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-03,1,20
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-04,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-05,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-06,0,14
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-07,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-08,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-09,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-10,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-11,1,21
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-12,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-13,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-14,0,15
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-15,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-16,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-17,1,21
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-18,1,21
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-19,0,15
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-20,0,14
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-21,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-22,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-23,1,20
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-24,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-25,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-26,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-27,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-28,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-29,0,15
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-30,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-10-31,1,21
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-01,1,20
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-02,0,14
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-03,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-04,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-05,0,13
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-06,1,23
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-07,1,20
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-08,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-09,0,14
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-10,0,14
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-11,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-12,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-13,1,21
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-14,1,22
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-15,1,24
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-16,0,17
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-17,0,16
+3,SKU-HB03,7-in-1 USB-C Multiport Hub,42.0,Accessories,2026-11-18,0,14
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-20,1,11
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-21,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-22,0,6
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-23,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-24,0,6
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-25,1,10
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-26,1,11
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-27,1,10
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-28,0,4
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-29,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-09-30,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-01,0,4
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-02,1,9
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-03,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-04,1,11
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-05,0,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-06,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-07,0,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-08,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-09,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-10,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-11,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-12,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-13,0,4
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-14,0,4
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-15,0,6
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-16,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-17,1,11
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-18,1,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-19,0,6
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-20,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-21,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-22,0,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-23,1,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-24,1,11
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-25,1,11
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-26,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-27,0,5
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-28,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-29,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-30,1,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-10-31,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-01,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-02,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-03,0,6
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-04,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-05,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-06,1,10
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-07,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-08,1,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-09,0,4
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-10,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-11,0,6
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-12,0,4
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-13,1,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-14,1,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-15,1,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-16,0,8
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-17,0,7
+4,SKU-MN04,27-inch 4K UHD Pro Display,349.99,Electronics,2026-11-18,0,5
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-20,1,18
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-21,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-22,0,12
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-23,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-24,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-25,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-26,1,18
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-27,1,19
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-28,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-29,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-09-30,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-01,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-02,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-03,1,16
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-04,1,16
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-05,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-06,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-07,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-08,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-09,1,18
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-10,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-11,1,16
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-12,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-13,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-14,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-15,0,12
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-16,1,18
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-17,1,17
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-18,1,18
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-19,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-20,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-21,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-22,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-23,1,17
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-24,1,16
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-25,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-26,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-27,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-28,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-29,0,12
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-30,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-10-31,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-01,1,19
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-02,0,13
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-03,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-04,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-05,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-06,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-07,1,19
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-08,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-09,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-10,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-11,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-12,0,10
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-13,1,16
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-14,1,18
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-15,1,15
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-16,0,14
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-17,0,11
+5,SKU-SD05,Portable NVMe SSD 1TB,109.99,Storage,2026-11-18,0,14
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-20,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-21,0,5
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-22,0,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-23,0,5
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-24,0,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-25,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-26,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-27,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-28,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-29,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-09-30,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-01,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-02,1,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-03,1,10
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-04,1,11
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-05,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-06,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-07,0,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-08,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-09,1,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-10,1,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-11,1,11
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-12,0,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-13,0,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-14,0,5
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-15,0,5
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-16,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-17,1,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-18,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-19,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-20,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-21,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-22,0,5
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-23,1,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-24,1,10
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-25,1,10
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-26,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-27,0,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-28,0,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-29,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-30,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-10-31,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-01,1,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-02,0,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-03,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-04,0,5
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-05,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-06,1,10
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-07,1,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-08,1,8
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-09,0,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-10,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-11,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-12,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-13,1,12
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-14,1,9
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-15,1,10
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-16,0,6
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-17,0,7
+6,SKU-HP06,Active Noise-Cancelling Headphones,149.99,Audio,2026-11-18,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-20,1,17
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-21,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-22,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-23,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-24,0,12
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-25,1,16
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-26,1,14
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-27,1,14
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-28,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-29,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-09-30,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-01,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-02,1,17
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-03,1,18
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-04,1,17
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-05,0,13
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-06,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-07,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-08,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-09,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-10,1,18
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-11,1,14
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-12,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-13,0,13
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-14,0,13
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-15,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-16,1,17
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-17,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-18,1,14
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-19,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-20,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-21,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-22,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-23,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-24,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-25,1,14
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-26,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-27,0,13
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-28,0,12
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-29,0,13
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-30,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-10-31,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-01,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-02,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-03,0,12
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-04,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-05,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-06,1,16
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-07,1,17
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-08,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-09,0,11
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-10,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-11,0,9
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-12,0,12
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-13,1,14
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-14,1,17
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-15,1,15
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-16,0,10
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-17,0,12
+7,SKU-SW07,GPS Smart Fitness Tracker Watch,199.95,Wearables,2026-11-18,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-20,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-21,0,9
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-22,0,9
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-23,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-24,0,9
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-25,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-26,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-27,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-28,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-29,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-09-30,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-01,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-02,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-03,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-04,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-05,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-06,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-07,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-08,0,9
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-09,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-10,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-11,1,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-12,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-13,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-14,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-15,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-16,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-17,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-18,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-19,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-20,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-21,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-22,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-23,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-24,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-25,1,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-26,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-27,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-28,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-29,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-30,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-10-31,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-01,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-02,0,8
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-03,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-04,0,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-05,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-06,1,12
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-07,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-08,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-09,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-10,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-11,0,10
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-12,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-13,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-14,1,16
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-15,1,14
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-16,0,9
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-17,0,11
+8,SKU-MC08,Studio USB Condenser Microphone,69.99,Audio,2026-11-18,0,11
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-20,1,24
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-21,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-22,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-23,0,17
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-24,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-25,1,27
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-26,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-27,1,25
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-28,0,17
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-29,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-09-30,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-01,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-02,1,27
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-03,1,25
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-04,1,26
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-05,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-06,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-07,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-08,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-09,1,26
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-10,1,24
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-11,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-12,0,17
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-13,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-14,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-15,0,17
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-16,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-17,1,24
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-18,1,25
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-19,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-20,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-21,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-22,0,15
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-23,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-24,1,24
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-25,1,26
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-26,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-27,0,15
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-28,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-29,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-30,1,27
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-10-31,1,24
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-01,1,26
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-02,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-03,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-04,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-05,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-06,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-07,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-08,1,26
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-09,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-10,0,16
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-11,0,19
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-12,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-13,1,23
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-14,1,27
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-15,1,24
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-16,0,15
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-17,0,18
+9,SKU-EB09,True Wireless Spatial Earbuds,89.0,Audio,2026-11-18,0,16
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-20,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-21,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-22,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-23,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-24,0,13
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-25,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-26,1,21
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-27,1,21
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-28,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-29,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-09-30,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-01,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-02,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-03,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-04,1,19
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-05,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-06,0,13
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-07,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-08,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-09,1,18
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-10,1,19
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-11,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-12,0,11
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-13,0,13
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-14,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-15,0,13
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-16,1,19
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-17,1,19
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-18,1,21
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-19,0,11
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-20,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-21,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-22,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-23,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-24,1,18
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-25,1,18
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-26,0,11
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-27,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-28,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-29,0,13
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-30,1,21
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-10-31,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-01,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-02,0,11
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-03,0,12
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-04,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-05,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-06,1,21
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-07,1,17
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-08,1,21
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-09,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-10,0,14
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-11,0,11
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-12,0,13
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-13,1,19
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-14,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-15,1,20
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-16,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-17,0,15
+10,SKU-SP10,Rugged Waterproof Bluetooth Speaker,59.99,Audio,2026-11-18,0,15
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-20,1,34
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-21,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-22,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-23,0,24
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-24,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-25,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-26,1,33
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-27,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-28,0,24
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-29,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-09-30,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-01,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-02,1,34
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-03,1,37
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-04,1,37
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-05,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-06,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-07,0,26
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-08,0,26
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-09,1,33
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-10,1,33
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-11,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-12,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-13,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-14,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-15,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-16,1,35
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-17,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-18,1,35
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-19,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-20,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-21,0,24
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-22,0,24
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-23,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-24,1,35
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-25,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-26,0,24
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-27,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-28,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-29,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-30,1,37
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-10-31,1,33
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-01,1,35
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-02,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-03,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-04,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-05,0,22
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-06,1,34
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-07,1,34
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-08,1,33
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-09,0,26
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-10,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-11,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-12,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-13,1,36
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-14,1,33
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-15,1,37
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-16,0,23
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-17,0,25
+11,SKU-TM11,Thermal Insulated Tumbler 32oz,24.99,Kitchen,2026-11-18,0,24
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-20,1,20
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-21,0,13
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-22,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-23,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-24,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-25,1,19
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-26,1,20
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-27,1,18
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-28,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-29,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-09-30,0,14
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-01,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-02,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-03,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-04,1,19
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-05,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-06,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-07,0,13
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-08,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-09,1,20
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-10,1,22
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-11,1,18
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-12,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-13,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-14,0,14
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-15,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-16,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-17,1,20
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-18,1,18
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-19,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-20,0,14
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-21,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-22,0,15
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-23,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-24,1,18
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-25,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-26,0,14
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-27,0,15
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-28,0,13
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-29,0,15
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-30,1,19
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-10-31,1,22
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-01,1,20
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-02,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-03,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-04,0,15
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-05,0,15
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-06,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-07,1,22
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-08,1,20
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-09,0,14
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-10,0,13
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-11,0,12
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-12,0,14
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-13,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-14,1,19
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-15,1,21
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-16,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-17,0,16
+12,SKU-LP12,Aluminum Ergonomic Laptop Riser,39.99,Office,2026-11-18,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-20,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-21,0,14
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-22,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-23,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-24,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-25,1,24
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-26,1,22
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-27,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-28,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-29,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-09-30,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-01,0,18
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-02,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-03,1,25
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-04,1,21
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-05,0,18
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-06,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-07,0,14
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-08,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-09,1,24
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-10,1,24
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-11,1,25
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-12,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-13,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-14,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-15,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-16,1,21
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-17,1,21
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-18,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-19,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-20,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-21,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-22,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-23,1,25
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-24,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-25,1,24
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-26,0,18
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-27,0,18
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-28,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-29,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-30,1,25
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-10-31,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-01,1,23
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-02,0,17
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-03,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-04,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-05,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-06,1,22
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-07,1,21
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-08,1,22
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-09,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-10,0,14
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-11,0,18
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-12,0,15
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-13,1,22
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-14,1,22
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-15,1,24
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-16,0,16
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-17,0,18
+13,SKU-DL13,Smart Ambient LED Desk Lamp,49.5,Lighting,2026-11-18,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-20,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-21,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-22,0,16
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-23,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-24,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-25,1,25
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-26,1,26
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-27,1,25
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-28,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-29,0,16
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-09-30,0,20
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-01,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-02,1,26
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-03,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-04,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-05,0,20
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-06,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-07,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-08,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-09,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-10,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-11,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-12,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-13,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-14,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-15,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-16,1,26
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-17,1,25
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-18,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-19,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-20,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-21,0,16
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-22,0,16
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-23,1,27
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-24,1,27
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-25,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-26,0,20
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-27,0,16
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-28,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-29,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-30,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-10-31,1,26
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-01,1,24
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-02,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-03,0,16
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-04,0,20
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-05,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-06,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-07,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-08,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-09,0,17
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-10,0,20
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-11,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-12,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-13,1,27
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-14,1,26
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-15,1,28
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-16,0,19
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-17,0,18
+14,SKU-CP14,Fast Wireless Charging Pad 15W,34.99,Accessories,2026-11-18,0,20
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-20,1,14
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-21,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-22,0,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-23,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-24,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-25,1,11
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-26,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-27,1,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-28,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-29,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-09-30,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-01,0,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-02,1,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-03,1,11
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-04,1,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-05,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-06,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-07,0,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-08,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-09,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-10,1,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-11,1,11
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-12,0,8
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-13,0,8
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-14,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-15,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-16,1,11
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-17,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-18,1,14
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-19,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-20,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-21,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-22,0,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-23,1,11
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-24,1,11
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-25,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-26,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-27,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-28,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-29,0,7
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-30,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-10-31,1,14
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-01,1,14
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-02,0,8
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-03,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-04,0,6
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-05,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-06,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-07,1,13
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-08,1,12
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-09,0,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-10,0,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-11,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-12,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-13,1,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-14,1,14
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-15,1,10
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-16,0,9
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-17,0,8
+15,SKU-MO15,Smart Desktop Hydroponic Planter,54.99,Lifestyle,2026-11-18,0,10
